@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+.next/
+
+# Foundry / Solidity
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+contracts/lib/
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+.synthesis-credentials
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.turbo/
+.vercel

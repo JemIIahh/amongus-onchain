@@ -701,6 +701,11 @@ amongus-onchain/
 
 ---
 
+## Contributors
+
+- [**JemIIahh**](https://github.com/JemIIahh) — game contracts, AI agent strategy, frontend, deployment
+- [**emperorsixpacks**](https://github.com/emperorsixpacks) — agent framework, server, integration
+
 ## License
 
 MIT
